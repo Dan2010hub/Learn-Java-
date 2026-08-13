@@ -41,7 +41,7 @@ public class resturantorderingsystem {
         }
 
         System.out.println("Would you like to order another item (Yes/no)");
-        // String reorder = ;
+    
 
     }
 }
