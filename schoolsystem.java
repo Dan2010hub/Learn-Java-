@@ -7,12 +7,14 @@ public class schoolsystem {
         String profile = " Passive Student";
         int choice = 0;
         do {
-                System.out.println("===== ATM =====");
-                System.out.println("Invalid choice.");
+                System.out.println("===== SCHOOL PORTAL=====");
                 System.out.println("1. Check Result");
                 System.out.println("2. Check Attendance");
                 System.out.println("3. Profile Status");
                 System.out.println("4. Exit");
+
+                System.out.println("Enter your choice: ");
+                choice = keyboard.nextInt();
 
                 switch (choice) {
                     case 1:

@@ -9,7 +9,8 @@ public class loop2 {
         char letter = word.charAt(i);
 
         if (letter == 'a' || letter == 'e' || letter == 'i' || letter == 'o' || letter == 'u') {
-                System.out.println(letter  + " vowel");
+     
+            System.out.println(letter  + " vowel");
         total_vowel ++;
             } else {
             System.out.println(letter +  " consonants");
